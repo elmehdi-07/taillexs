@@ -1,0 +1,8 @@
+{
+  "name": "Remix: tailleXS",
+  "description": "Interactive sizing guide, custom size calculator, and premium minimalist press-on nail catalog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
